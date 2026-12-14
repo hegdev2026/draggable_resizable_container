@@ -17,6 +17,11 @@
 
 # Draggable Resizable Container
 
+<p align="center">
+  <img src="https://raw.githubusercontent.com/hegdev2026/draggable_resizable_container/main/doc/demo.gif" alt="draggable_resizable_container demo">
+</p>
+
+
 **Draggable & Resizable Container**: 
   - The core feature of this package is a customizable container that allows users to change its height by dragging the bottom handle. It can be resized vertically, providing a dynamic and interactive user experience.
 
