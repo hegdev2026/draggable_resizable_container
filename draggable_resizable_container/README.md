@@ -1,16 +1,16 @@
-[![Contributors](https://img.shields.io/github/contributors/subshegde/draggable_resizable_container.svg?style=for-the-badge)](https://github.com/subshegde/draggable_resizable_container/graphs/contributors)
+[![Contributors](https://img.shields.io/github/contributors/hegdev2026/draggable_resizable_container.svg?style=for-the-badge)](https://github.com/hegdev2026/draggable_resizable_container/graphs/contributors)
 
-[![Forks](https://img.shields.io/github/forks/subshegde/draggable_resizable_container.svg?style=for-the-badge)](https://github.com/subshegde/draggable_resizable_container/network/members)
+[![Forks](https://img.shields.io/github/forks/hegdev2026/draggable_resizable_container.svg?style=for-the-badge)](https://github.com/hegdev2026/draggable_resizable_container/network/members)
 
-[![Stargazers](https://img.shields.io/github/stars/subshegde/draggable_resizable_container.svg?style=for-the-badge)](https://github.com/subshegde/draggable_resizable_container/stargazers)
+[![Stargazers](https://img.shields.io/github/stars/hegdev2026/draggable_resizable_container.svg?style=for-the-badge)](https://github.com/hegdev2026/draggable_resizable_container/stargazers)
 
-[![Issues](https://img.shields.io/github/issues/subshegde/draggable_resizable_container.svg?style=for-the-badge)](https://github.com/subshegde/draggable_resizable_container/issues)
+[![Issues](https://img.shields.io/github/issues/hegdev2026/draggable_resizable_container.svg?style=for-the-badge)](https://github.com/hegdev2026/draggable_resizable_container/issues)
 
 [![LinkedIn](https://img.shields.io/badge/-LinkedIn-black.svg?style=for-the-badge&logo=linkedin&colorB=555)](https://linkedin.com/in/subrahmanya-s-hegde-2329112a2)
 
 [![Instagram](https://img.shields.io/badge/-Instagram-black.svg?style=for-the-badge&logo=instagram&colorB=555)](https://instagram.com/_ss_hegde)
 
-[![GitHub](https://img.shields.io/badge/-GitHub-black.svg?style=for-the-badge&logo=github&colorB=555)](https://github.com/subshegde)
+[![GitHub](https://img.shields.io/badge/-GitHub-black.svg?style=for-the-badge&logo=github&colorB=555)](https://github.com/hegdev2026)
 
 [![YouTube](https://img.shields.io/badge/-YouTube-black.svg?style=for-the-badge&logo=youtube&colorB=555)](https://youtube.com/@sshegde.visuals)
 
@@ -133,10 +133,10 @@ Let’s build something great together!
 
 ## Authors
 
-- [@subshegde](https://www.github.com/subshegde)
+- [@hegdev2026](https://www.github.com/hegdev2026)
 
 
 ## Feedback
 
-If you have any feedback, please reach out to us at subrahmanya460@gmail.com
+If you have any feedback, please reach out to us at hegdev.official@gmail.com
 
